@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "NAME": "Patna",
+        "STATE": "Bihar",
+        "DISTRICT_CODE": "BR001"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[85.0, 25.5], [85.5, 25.5], [85.5, 26.0], [85.0, 26.0], [85.0, 25.5]]]
+      }
+    }
+  ]
+}
